@@ -11,7 +11,7 @@ from google.oauth2 import service_account
 # ------------------------------------------------------------------
 PROJECT_ID   = "direct-tribute-502305-q5"
 TABLE        = "direct-tribute-502305-q5.recruitment.pipeline"
-GEMINI_MODEL = "gemini-2.5-flash"   # if this errors, try "gemini-2.0-flash"
+GEMINI_MODEL = "gemini-flash-latest"   # if this errors, try "gemini-2.0-flash"
 
 SCHEMA = """
 Table: `direct-tribute-502305-q5.recruitment.pipeline`
